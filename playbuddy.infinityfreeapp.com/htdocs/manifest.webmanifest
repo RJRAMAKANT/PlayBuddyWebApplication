@@ -1,0 +1,22 @@
+{
+  "name": "PlayBuddy — Find Opponents & Run Tournaments",
+  "short_name": "PlayBuddy",
+  "description": "Find sports opponents near you, host tournaments and score matches live.",
+  "id": "/",
+  "start_url": "dashboard.php?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d26",
+  "theme_color": "#4326d8",
+  "categories": ["sports", "social"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Quick Score", "url": "dashboard.php?tab=quick", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Tournaments", "url": "dashboard.php?tab=tournaments", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

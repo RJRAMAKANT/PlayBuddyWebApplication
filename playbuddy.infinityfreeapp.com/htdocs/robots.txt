@@ -1,0 +1,13 @@
+# PlayBuddy — https://ramakantagahan.free.je
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /download_app.php
+Disallow: /admin.php
+Disallow: /dashboard.php
+Disallow: /upload_check.php
+Disallow: /smtptest.php
+Disallow: /config.php
+Disallow: /helpers.php
+
+Sitemap: https://ramakantagahan.free.je/sitemap.php
