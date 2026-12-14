@@ -1,15 +1,15 @@
 <?php
 define('DB_HOST', 'sql200.infinityfree.com');    // paste your host
-define('DB_NAME', 'if0_43110289_Portfolio');       // paste your db name
-define('DB_USER', 'if0_43110289');               // paste your db user
-define('DB_PASS', 'Ramakanta12345');              // paste your db password
-define('GEOAPIFY_KEY', '942ee4681c84402895eb713c1228507a');
+define('DB_NAME', '');       // paste your db name
+define('DB_USER', '');               // paste your db user
+define('DB_PASS', '');              // paste your db password
+define('GEOAPIFY_KEY', '');
 define('SESSION_NAME', 'playpal_session');
 
 define('SMTP_HOST', 'smtp.gmail.com');
 define('SMTP_PORT', 587);
 define('SMTP_USER', 'ramakantgahan@gmail.com');       // your Gmail address
-define('SMTP_PASS', 'heatplbxuafypgha');         // 16-char app password, NO spaces
+define('SMTP_PASS', '');         // 16-char app password, NO spaces
 define('SMTP_FROM', 'ramakantgahan@gmail.com');       // same as SMTP_USER usually
 define('SMTP_FROM_NAME', 'PlayPal');
 
